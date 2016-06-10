@@ -4,7 +4,12 @@ Contents
 <link rel="import" href="../../polymer/polymer.html">
 <link rel="import" href="../../iron-icons/iron-icons.html">
 <link rel="import" href="../icon-toggle.html">
-
+README.md
+bower_components
+demo
+icon-toggle-finished
+icon-toggle.html
+bower.json
 
 <dom-module id="icon-toggle-demo">
   <template>
